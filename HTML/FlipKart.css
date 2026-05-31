@@ -1,0 +1,273 @@
+body{
+        overflow-x: hidden;
+      }
+
+        .nav{
+            background-color: yellow;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            /* color: white; */
+
+        }
+        
+
+        *{
+          margin: 0;
+          padding: 0;
+          /* box-sizing: border-box; */
+        }
+      
+        ul{
+            display: flex;
+            list-style: none;
+            /* justify-content: space-around; */
+            /* color: black; */
+            margin: left 500px; 
+          }
+
+        a{
+            text-decoration: none;
+            color: white;
+            padding: 20px;
+          }
+
+          img{
+            /* width: 200px; */
+            height: 400px;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+          }
+
+          .icon{
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+          }
+
+          main{
+            margin: 30px;
+          }
+
+          a:hover{
+            color: orangered;
+            text-decoration: underline;
+          }
+         
+          .cards{
+              margin-left: 60px; ;
+              justify-content:space-around;
+              align-items: center;
+              display: grid;
+              grid-template-columns: repeat(4, 1fr); 
+              gap: 20px;
+              padding: 20px;
+            }
+
+            .card{
+              text-align: center;
+              box-shadow: 10px 10px 5px grey;
+              transition: transform 0.3 ease;
+            }
+
+            .card-hover{
+              transform:scale(1.1);
+            }
+
+            .in{
+              width: 300px;
+              border-radius: 5px;
+              border-color: orange;
+            }
+
+            svg{
+              margin-top: 5px;
+            }
+
+            .cards2{
+              margin-left: 40px;
+              justify-content: space-around;
+              display: grid;
+              grid-template-columns: repeat(4, 1fr);
+              gap: 20px;
+              padding: 20px;
+            }
+
+            .card-text{
+              padding-top: 10px;
+              padding-right: 70px;
+
+            }
+
+            @media(max-width: 768px){
+              .in{
+                margin-right: 150px;
+                width: 300px;
+                border-radius: 5px;
+                border-color: orange;
+              }
+            }
+          .btn-primary:hover{
+            background-color: white;
+            color: blue;
+          }
+          .btn1:hover{
+            background-color: orangered;
+            color: white;
+            ;
+          }
+          .btn1{
+            background-color: white;
+            color: orangered;
+            border-color: orangered;
+          }
+         
+          .footer{
+            border: 1px solid black;
+            background-color: rgba(10, 10, 57, 0.941);
+            color: white;
+          }
+
+          .foot{
+            display: flex;
+            justify-content: space-around;
+            padding-top: 10px;
+          }
+
+          .bu{
+            border-radius: 5px;
+            justify-content: space-around;
+            background-color: rgba(10, 10, 57, 0.941);
+
+          }
+
+          .bu1{
+            border-radius: 5px;
+            justify-content: space-around;
+          }
+          .bu1:hover{
+            background-color: blue;
+            color: white;
+          }
+
+          .bu:hover{
+            background-color: red;
+            color: white;
+          }
+          .cust{
+            margin-left: 100px;
+          }
+          .Qui{
+            margin-left: 200px;
+          }
+          .fol{
+            margin-left: 150px;
+          }
+          .news{
+            margin-left: 150px;
+          }
+          .mat{
+            display: flex;
+          }
+          .last{
+            margin-left: 100px;
+            display: flex;
+          }
+          .link{
+            margin-left: 550px;
+          }
+           .icon span {
+  width: 25px;
+  height: 3px;
+  background: black;
+  margin: 4px 0;
+}
+
+         @media(max-width:768px){
+          .in{
+            margin-right: 150px;
+            width:100px;
+            border-radius: 5px;
+            border-color: blue;
+          }
+          .nav-links {
+             display: none;
+             flex-direction: column;
+             position: absolute;
+             top: 60px;
+             right: 0;
+             background: #222;
+             width: 100%;
+             text-align: center;
+        }
+       .icon {
+        display: flex;
+        margin-right: 50px;
+        }
+
+        img{
+         height:200px;
+            width:100px; 
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+
+  }
+
+  .cards{
+            /* border: 1px solid black;
+            display:grid;
+            grid-template-columns: 2,1fr;
+            grid-row:row; 
+            margin: 40px;
+            justify-content: space-around;
+            flex-direction:column; */
+
+            grid-template-columns: repeat(2, 1fr);
+        
+            
+        }
+
+        .cards2{
+          grid-template-columns: repeat(2, 1fr);
+
+        }
+
+        .view{
+          text-align: center;
+          /* width: 20% */
+        }
+        .view button{
+          width:50%;
+        }
+
+        .cust{
+          margin-left: 50px;
+        }
+         .Qui{
+          margin-left: 150px;
+        }
+
+        .fol{
+          margin-left: 100px;
+        }
+        .news{
+          margin-left: 90px;
+          /* gap:10px; */
+        }
+       .last{
+          margin-left: 10px;
+          /* display: flex; */
+        }
+        .link{
+          display:flex;
+          margin-left: 5px;
+          /* margin-right: 10px; */
+          /* padding-right: 1000px; */
+        }
+        .an{
+          padding-top: 3px;
+          margin-left: 70px;
+        }
+        }
